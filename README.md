@@ -1,7 +1,9 @@
 # Spotify Soloist в ОЗУ для Яндекс Станций
 > [!IMPORTANT]
 > **Это экспериментальный проект**, который может работать нестабильно или не работать вовсе.
->
+> 
+> *Для проекта требуется [рут на Яндекс Станции](https://hackalice.me)*
+> 
 > Проверено только на Яндекс Станции Мини 2.
 
 > [!CAUTION]
@@ -39,5 +41,6 @@
 - `S99zzzramsoloist` запускает эти скрипты
 ## Особые благодарности
 [Horohi/soloist-station-lite](https://github.com/Horohi/soloist-station-lite) - за технические решения, использованные в этом проекте
+[Marker284/yandex-station-extended](https://github.com/Marker284/yandex-station-extended) - за развитие рута среди Яндекс Станций
 ## Лицензии
 MIT License. Spotify Soloist является проприетарным программным обеспечением Spotify AB.
